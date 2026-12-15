@@ -10,7 +10,7 @@
 [下载 Windows x64 安装包](https://github.com/1036687414-dev/Sorter/releases/latest) · [提交建议或报告问题](https://github.com/1036687414-dev/Sorter/issues/new)
 </div>
 
-![Sorter 文献库界面，使用虚构示例数据](preview.png)
+![Sorter 文献库界面，使用虚构示例数据](v2.2.0preview.png)
 
 *截图使用虚构数据演示界面，文献内容不作为研究依据。*
 

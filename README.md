@@ -1,7 +1,7 @@
 <div align="center">
 <img src="book.png" width="80" alt="Sorter 图标">
 
-# Sorter
+# Sorter|轻量文献整理大师
 
 **把下载的 PDF 整理成可搜索、可筛选、可导出的个人文献库。**
 

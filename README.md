@@ -32,7 +32,7 @@
 Get-FileHash -Algorithm SHA256 .\Sorter-Setup-2.2.7-x64.exe
 ```
 
-对照 [v2.2.7 校验文件](https://github.com/Baijiane/Sorter/releases/download/v2.2.7/SHA256SUMS.txt) 中同名文件的 64 位校验值，字母大小写不限。哈希可以核对文件是否一致，无法单独证明发布者身份。
+对照同一个 Release 的 Assets 中 `SHA256SUMS.txt` 里同名文件的 64 位校验值，字母大小写不限。哈希可以核对文件是否一致，无法单独证明发布者身份。
 
 当前安装包未使用 Windows 代码签名证书，Windows 可能显示「未知发布者」或 SmartScreen 警告。请保留系统防护，来源不明或校验值不一致时不要运行。
 

@@ -142,6 +142,21 @@ DeepSeek 按个人账户用量计费，可点击「查看余额」查询可用�
 
 通过「设置 → 关于 Sorter → 检查更新」查看新版。自 v2.2.6 起，应用内更新会验证 Ed25519 签名清单和安装包 SHA-256，用户确认后、启动安装前会自动备份书目、想法与设置。**自动备份不包含原文**，可在升级弹窗另行导出完整归档。有可用的旧版安装包时，可在「关于 Sorter」回退程序版本，现有数据不会随之回退。
 
+安装包验证与安全反馈
+
+从 v2.2.6 起，Sorter 使用 Ed25519 验证更新清单。首次安装前也可使用[独立验证脚本](tools/verify_sorter.py)核对安装包，无需启动 Sorter。参见[公钥、指纹、签名规范和验证步骤](docs/UPDATE-SIGNING.md)。
+
+若发现安全漏洞，请按[安全政策](SECURITY.md)私下报告。请勿在公开 Issue 中发布漏洞细节、密钥或私人资料。
+
+### 独立验证
+
+请保留本版安装包和 `Sorter-update.json` 的原文件名，使用[验证脚本与步骤](https://github.com/Baijiane/Sorter/blob/main/docs/UPDATE-SIGNING.md)在运行前核对文件。请通过独立可信渠道核实首次信任的公钥。以下信息适用于使用当前密钥签发的版本。
+
+- Ed25519 原始公钥（十六进制）`4449fea5fbe08f23a168cef5681bcc72ea83611d3a0dec3fd157738d8b4ef564`
+- 32 字节公钥的 SHA-256 指纹 `8455b6ea880e60e502dad3bab6d61533a6f9a48217b2a4e0a65a3fce16b5e901`
+
+本版未使用 Windows Authenticode 代码签名证书，Windows 可能显示未知发布者或 SmartScreen 警告。验证有误时请停止安装并[私下报告](https://github.com/Baijiane/Sorter/security/advisories/new)。
+
 ## 反馈与建议
 
 Sorter 最初是为了省下反复给论文改名、翻文件夹找文章的时间。如果在你的学科里，有些文章总被分错方向，欢迎到 [Issues](https://github.com/Baijiane/Sorter/issues) 留下一条公开 DOI、当前分类和你期望的分类。
